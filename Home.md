@@ -2,6 +2,7 @@
 
 ### 連番PNGからアニメーションgifへの変換
 agifへの変換は[gifski](https://gif.ski)が心持ちが良い。パレットの取捨に品がある。
+brewで入れられるのでMacにやさしい。
 
 
 `gifski -o out.gif Rendered.**.png`
