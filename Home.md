@@ -8,7 +8,7 @@ agifへの変換は[gifski](https://gif.ski)が心持ちが良い。パレット
 
 ## Issues
 
-_後ほどまとめてCavalryのgithubに上げたいものメモ_
+_後ほどまとめてCavalryのgitlabに上げたいものメモ_
 
 * FPS inlet of Compositions do not react against external value node input.
 * Graph Editor pane is nice to have sliders that magnificy X-Y-axis indivisualy.
