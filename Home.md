@@ -11,4 +11,5 @@ agifへの変換は[gifski](https://gif.ski)が心持ちが良い。パレット
 _後ほどまとめてCavalryのgithubに上げたいものメモ_
 
 * FPS inlet of Compositions do not react against external value node input.
-* Symmetric parameter shall have "Symmetry" checkbox(e.g. Min/Max of Oscillator)
+* Graph Editor pane is nice to have sliders that magnificy X-Y-axis indivisualy.
+* Symmetric parameters are nice to have "Symmetry" checkbox(e.g. Min/Max of Oscillator)
