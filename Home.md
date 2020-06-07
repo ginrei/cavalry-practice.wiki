@@ -13,5 +13,5 @@ _後ほどまとめてCavalryのgitlabに上げたいものメモ_
 
 * FPS inlet of Compositions do not react against external value node input.
 * Graph Editor pane is nice to have sliders that magnificy X-Y-axis indivisualy.
-* Besier handle tweakability is better to be achieved through ease of magnification, not by offset-ed drag area. 
+* Besier handle tweakability is better to be achieved through ease of magnification, rather than offset-ed drag area. 
 * Symmetric parameters are nice to have "Symmetry" checkbox(e.g. Min/Max of Oscillator)
