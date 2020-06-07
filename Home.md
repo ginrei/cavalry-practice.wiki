@@ -15,3 +15,4 @@ _後ほどまとめてCavalryのgitlabに上げたいものメモ_
 * Graph Editor pane is nice to have sliders that magnificy X-Y-axis indivisualy.
 * Besier handle tweakability is better to be achieved through ease of magnification, rather than offset-ed drag area. 
 * Symmetric parameters are nice to have "Symmetry" checkbox(e.g. Min/Max of Oscillator)
+* Elements order in Scene Window is nice to be accessed by Key commands (in order to avoid getting unexpected nest/un-nest)
