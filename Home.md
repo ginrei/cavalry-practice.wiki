@@ -12,7 +12,8 @@ brewで入れられるのでMacにやさしい。
 _後ほどまとめてCavalryのgitlabに上げたいものメモ_
 
 * FPS inlet of Compositions do not react against external value node input.
-* Graph Editor pane is nice to have sliders that magnificy X-Y-axis indivisualy.
+* ~~Graph Editor pane is nice to have sliders that magnificy X-Y-axis indivisualy.~~
+  * Resolved in RP15
 * Besier handle tweakability is better to be achieved through ease of magnification, rather than offset-ed drag area. 
 * Symmetric parameters are nice to have "Symmetry" checkbox(e.g. Min/Max of Oscillator)
 * Elements order in Scene Window is nice to be accessed by Key commands as well (in order to avoid getting unexpected nest/un-nest)
