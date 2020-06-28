@@ -18,3 +18,4 @@ _後ほどまとめてCavalryのgitlabに上げたいものメモ_
   * Resolved in RP15
 * Symmetric parameters are nice to have "Symmetry" checkbox(e.g. Min/Max of Oscillator)
 * Elements order in Scene Window is nice to be accessed by Key commands as well (in order to avoid getting unexpected nest/un-nest)
+* Save Folder for Default Scene could not be /Applications/Cavalry/Contents/Resources/
